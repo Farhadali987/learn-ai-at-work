@@ -1,0 +1,6 @@
+payment_id,invoice_no,amount,confirmed_by,date,note
+PAY-9035,INV-4247,50.49,Rosa,2026-11-02,"Part payment to INV-4247; the rest of INV-4247 stays open"
+PAY-9036,INV-4242,281.05,Rosa,2026-11-02,"Applies 281.05 to INV-4242; the extra 120.00 is held unallocated (policy 8.1)"
+PAY-9038,INV-4197,1395.69,Rosa,2026-11-02,"Applies to INV-4197 as Westgate's remittance shows"
+PAY-9038,INV-4256,1442.92,Rosa,2026-11-02,"Applies to INV-4256 as Westgate's remittance shows"
+PAY-9037,INV-4220,495.46,Ben,2026-11-02,"Pays INV-4220 in full; Ben confirmed by phone"
